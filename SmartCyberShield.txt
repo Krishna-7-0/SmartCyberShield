@@ -1,0 +1,11 @@
+C:\krushna\SmartCyberShield\
+│
+├── app.py
+├── train_model.py
+├── generate_sample_dataset.py
+├── phishing_data.csv
+├── model.pkl
+├── requirements.txt
+└── templates\
+    └── index.html
+

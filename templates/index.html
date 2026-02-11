@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCyberShield - Website Checker</title>
+    <style>
+        body {
+            background: linear-gradient(120deg, #001f3f, #0074D9);
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            padding-top: 60px;
+        }
+        .box {
+            background: rgba(255,255,255,0.1);
+            width: 380px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px #00c4ff;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 15px 0;
+            border: none;
+            border-radius: 8px;
+        }
+        button {
+            background-color: #00c4ff;
+            border: none;
+            color: black;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover { background: #00ffaa; }
+        .result {
+            margin-top: 15px;
+            font-size: 1.1em;
+        }
+        a {
+            color: #00ffaa;
+            text-decoration: none;
+            display: block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>🛡 SmartCyberShield</h1>
+        <p>Check if a website is safe or fake</p>
+        <form action="/check" method="post">
+            <input type="text" name="url" placeholder="Enter website URL..." required>
+            <button type="submit">Check Website</button>
+        </form>
+        {% if result %}
+            <div class="result">{{ result }}</div>
+        {% endif %}
+        <a href="/password">🔐 Check Password Strength</a>
+    </div>
+</body>
+</html>
